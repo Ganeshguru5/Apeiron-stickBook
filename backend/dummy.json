@@ -1,0 +1,102 @@
+[
+  {
+    "employeeId": "EMP001",
+    "username": "jdoe",
+    "password": "Pass@123",
+    "email": "jdoe@apeironengg.com",
+    "firstName": "John",
+    "lastName": "Doe",
+    "department": "Engineering",
+    "role": "Software Engineer"
+  },
+  {
+    "employeeId": "EMP002",
+    "username": "asmith",
+    "password": "Smith#456",
+    "email": "asmith@apeironengg.com",
+    "firstName": "Alice",
+    "lastName": "Smith",
+    "department": "HR",
+    "role": "HR Manager"
+  },
+  {
+    "employeeId": "EMP003",
+    "username": "rpatel",
+    "password": "Rpatel@789",
+    "email": "rpatel@apeironengg.com",
+    "firstName": "Ravi",
+    "lastName": "Patel",
+    "department": "Finance",
+    "role": "Accountant"
+  },
+  {
+    "employeeId": "EMP004",
+    "username": "mmartinez",
+    "password": "Mmart!234",
+    "email": "mmartinez@apeironengg.com",
+    "firstName": "Maria",
+    "lastName": "Martinez",
+    "department": "Marketing",
+    "role": "Marketing Executive"
+  },
+  {
+    "employeeId": "EMP005",
+    "username": "klee",
+    "password": "Klee#789",
+    "email": "klee@apeironengg.com",
+    "firstName": "Kevin",
+    "lastName": "Lee",
+    "department": "Engineering",
+    "role": "DevOps Engineer"
+  },
+  {
+    "employeeId": "EMP006",
+    "username": "snguyen",
+    "password": "Snguy3n@!",
+    "email": "snguyen@apeironengg.com",
+    "firstName": "Sophia",
+    "lastName": "Nguyen",
+    "department": "Product",
+    "role": "Product Manager"
+  },
+  {
+    "employeeId": "EMP007",
+    "username": "ahassan",
+    "password": "Ahass@n45",
+    "email": "ahassan@apeironengg.com",
+    "firstName": "Ahmed",
+    "lastName": "Hassan",
+    "department": "Engineering",
+    "role": "Frontend Developer"
+  },
+  {
+    "employeeId": "EMP008",
+    "username": "jwilson",
+    "password": "Jwil$on12",
+    "email": "jwilson@apeironengg.com",
+    "firstName": "Jessica",
+    "lastName": "Wilson",
+    "department": "Sales",
+    "role": "Sales Executive"
+  },
+  {
+    "employeeId": "EMP009",
+    "username": "bthomas",
+    "password": "Bthom@123",
+    "email": "bthomas@apeironengg.com",
+    "firstName": "Brian",
+    "lastName": "Thomas",
+    "department": "Support",
+    "role": "Support Engineer"
+  },
+  {
+    "employeeId": "EMP010",
+    "username": "mfernandez",
+    "password": "Mfern#567",
+    "email": "mfernandez@apeironengg.com",
+    "firstName": "Maria",
+    "lastName": "Fernandez",
+    "department": "Engineering",
+    "role": "Backend Developer"
+  }
+]
