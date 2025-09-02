@@ -6,6 +6,7 @@ const cors = require('cors')
 const data = require('./dummy.json')
 
 const app = express();
+const ib= 10
 const port = 5010;
 
 app.use(cors({
